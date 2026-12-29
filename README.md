@@ -1,5 +1,7 @@
 # Helpdesk Insights (Python)
 
+[![CI](https://github.com/juanloiola/helpdesk-insights-python/actions/workflows/ci.yml/badge.svg)](https://github.com/juanloiola/helpdesk-insights-python/actions/workflows/ci.yml)
+
 Projeto de estudo que analisa chamados de suporte exportados em CSV e gera um
 relatório com volume por categoria/prioridade/status, tempo médio de resolução
 e chamados fora do SLA.
