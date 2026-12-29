@@ -1,0 +1,7 @@
+id,categoria,prioridade,status,aberto_em,resolvido_em
+1,rede,alta,resolvido,2026-12-01T09:00,2026-12-01T12:30
+2,acesso,media,resolvido,2026-12-01T10:00,2026-12-02T09:00
+3,hardware,baixa,resolvido,2026-12-02T08:00,2026-12-05T10:00
+4,rede,critica,resolvido,2026-12-03T14:00,2026-12-03T20:00
+5,software,media,aberto,2026-12-04T11:00,
+6,acesso,alta,resolvido,2026-12-04T13:00,2026-12-04T16:00
